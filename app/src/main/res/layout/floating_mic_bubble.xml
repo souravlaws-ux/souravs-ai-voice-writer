@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <ImageButton
+        android:id="@+id/floatBtnMic"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:alpha="0.85"
+        android:background="@drawable/bg_mic_circle"
+        android:contentDescription="ভাসমান মাইক"
+        android:elevation="8dp"
+        android:padding="14dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_mic" />
+
+    <TextView
+        android:id="@+id/floatTvBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="#CC1A1A1A"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:text="✦ রিফাইন"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp" />
+</LinearLayout>

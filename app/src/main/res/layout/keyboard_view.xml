@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F2F3F5"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Top Mode & Language Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="8dp">
+
+        <Button
+            android:id="@+id/kbBtnMode"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="✦ রিফাইন"
+            android:textColor="@color/primary_red"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/kbTvLangPair"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:text="বাংলা → বাংলা"
+            android:textColor="@color/text_dark"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/kbBtnSettings"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="সেটিংস"
+            android:src="@drawable/ic_settings" />
+    </LinearLayout>
+
+    <!-- Center Mic Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/kbBtnCancel"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="✕"
+            android:textColor="@color/text_dark" />
+
+        <TextView
+            android:id="@+id/kbTvStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="মাইকে চাপুন, বলুন, লেখা বসে যাবে"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp" />
+
+        <ImageButton
+            android:id="@+id/kbBtnMic"
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:background="@drawable/bg_mic_circle"
+            android:contentDescription="মাইক"
+            android:padding="18dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_mic" />
+    </LinearLayout>
+
+    <!-- Bottom Utility Keys -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/kbKeySwitch"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="56dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="ABC"
+            android:textColor="@color/text_dark"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/kbKeyComma"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="42dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text=","
+            android:textColor="@color/text_dark" />
+
+        <Button
+            android:id="@+id/kbKeySpace"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="SPACE"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/kbKeyDari"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="42dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="।"
+            android:textColor="@color/text_dark" />
+
+        <Button
+            android:id="@+id/kbKeyBackspace"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="⌫"
+            android:textColor="@color/text_dark" />
+
+        <Button
+            android:id="@+id/kbKeyEnter"
+            android:layout_width="54dp"
+            android:layout_height="match_parent"
+            android:backgroundTint="@color/text_dark"
+            android:text="↵"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+</LinearLayout>

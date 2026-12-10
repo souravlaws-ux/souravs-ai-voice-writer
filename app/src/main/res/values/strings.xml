@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sourav\'s AI Voice Writer</string>
+    <string name="settings_title">সেটিংস ও সেটআপ</string>
+    <string name="keyboard_name">Sourav\'s AI Voice Keyboard</string>
+    <string name="accessibility_service_label">Sourav\'s AI Voice Writer (ভাসমান মাইক)</string>
+    <string name="accessibility_service_description">ভাসমান মাইক ব্যবহার করে যেকোনো অ্যাপের লেখার ঘরে সরাসরি ভয়েস থেকে টেক্সট বসানোর জন্য এই অনুমতি প্রয়োজন।</string>
+</resources>
