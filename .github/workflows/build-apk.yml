@@ -1,0 +1,42 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Build Debug APK
+        run: |
+          if [ -f "settings.gradle.kts" ]; then
+            gradle assembleDebug --no-daemon
+          elif [ -f "SouravsAIVoiceWriter/settings.gradle.kts" ]; then
+            cd SouravsAIVoiceWriter && gradle assembleDebug --no-daemon
+          else
+            echo "Project files not found!"
+            exit 1
+          fi
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Sourav-AI-Voice-Writer-APK
+          path: "**/app/build/outputs/apk/debug/app-debug.apk"
