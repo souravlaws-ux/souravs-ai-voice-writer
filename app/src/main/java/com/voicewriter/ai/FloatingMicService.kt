@@ -175,7 +175,7 @@ class FloatingMicService : Service() {
                 "ভাসমান মাইক",
                 NotificationManager.IMPORTANCE_LOW
             )
-            getSystemService(NotificationManager.class).createNotificationChannel(channel)
+            getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
         }
         val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             Notification.Builder(this, channelId)
